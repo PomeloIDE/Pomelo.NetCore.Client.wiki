@@ -82,3 +82,17 @@
 **介绍**
 
 该方法被Invoke时，客户端将清空原有Ace Editor中的行号前错误标记，并生成新的错误标记。
+
+----------
+
+### OnHighlightJsonReceived
+
+**参数列表**
+
+参数 | 类型 | 备注
+----|------|----
+返回JSON | string | 节点端调用OmniSharp中highlight接口所返回的JSON内容
+
+**介绍**
+
+该方法被Invoke时，客户端将会把Ace Editor本地高亮模块没有渲染为高亮显示的变量、类或其他内容执行代码高亮渲染。
