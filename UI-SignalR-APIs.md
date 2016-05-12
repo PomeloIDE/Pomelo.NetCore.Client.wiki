@@ -142,3 +142,45 @@
 **介绍**
 
 该方法被Invoke时，客户端的Console界面将会Append Text。
+
+----------
+
+### OnBranchesReceived
+
+**参数列表**
+
+参数 | 类型 | 备注
+----|------|----
+分支列表 | string | JSON的字符串数组，如：["master", "dev", "release"]
+
+**介绍**
+
+该方法被Invoke时，客户端会存储当前打开项目的分支列表。
+
+----------
+
+### OnBranchSwitched
+
+**参数列表**
+
+参数 | 类型 | 备注
+----|------|----
+分支| string | 切换到的分支
+
+**介绍**
+
+该方法被Invoke时，客户端会更新活动分支信息。
+
+----------
+
+### OnGitDiffReceived
+
+**参数列表**
+
+参数 | 类型 | 备注
+----|------|----
+Diff信息| string | 由节点传递的JSON形式的Git Diff信息
+
+**介绍**
+
+该方法被Invoke时，客户端会更新Git Commit界面中的文件。
