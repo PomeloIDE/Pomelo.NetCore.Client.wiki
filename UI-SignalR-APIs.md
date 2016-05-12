@@ -54,3 +54,17 @@
 **介绍**
 
 该方法被Invoke时，客户端将重新生成DIRECTORY LIST。
+
+----------
+
+### OnAutoCompleteJsonReceived
+
+**参数列表**
+
+参数 | 类型 | 备注
+----|------|----
+返回JSON | string | 节点端调用OmniSharp中autocomplete接口所返回的JSON内容
+
+**介绍**
+
+该方法被Invoke时，客户端将弹出候选代码列表。
