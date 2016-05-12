@@ -26,6 +26,8 @@
 
 该方法被Invoke时，会缓存该文件内容，当用户打开该文件时，展示文件内容。
 
+----------
+
 ### OnFileSaved
 
 **参数列表**
@@ -40,3 +42,15 @@
 该方法被Invoke时，客户端将检查该文件是否被打开，如果没有被打开则不执行任何动作。如果文件被打开则会进行文件hash值对比，如果相同，则在WORKING LIST中去掉已编辑的星号标记(*)，否则保留星号标记。
 
 ----------
+
+### OnDirectoryTreeReceived
+
+**参数列表**
+
+参数 | 类型 | 备注
+----|------|----
+文件结构 | string | 返回如下格式的JSON，表示文件结构：["Startup.cs", "project.json", { "Controllers": [" AccountController.cs ", "HomeController.cs"] }]
+
+**介绍**
+
+该方法被Invoke时，客户端将检查该文件是否被打开，如果没有被打开则不执行任何动作。如果文件被打开则会进行文件hash值对比，如果相同，则在WORKING LIST中去掉已编辑的星号标记(*)，否则保留星号标记。
